@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-label="Student-OS-X — Real-Time Opportunity Tracker Pipeline Console">
+  <defs>
+    <clipPath id="sosClip"><rect x="0" y="0" width="880" height="264" rx="12"/></clipPath>
+    <path id="pipePath" d="M58,144 L442,144"/>
+    <radialGradient id="pktWhite">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="40%" stop-color="#E4E4E7"/>
+      <stop offset="100%" stop-color="#E4E4E7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#sosClip)">
+    <rect width="880" height="264" fill="#050507"/>
+
+    <!-- Header Bar -->
+    <rect x="0" y="0" width="880" height="52" fill="#0A0A0D"/>
+    <line x1="0" y1="52" x2="880" y2="52" stroke="#1C1C22" stroke-width="1"/>
+    <rect x="24" y="16" width="4" height="20" fill="#E4E4E7"/>
+    <text x="40" y="31" fill="#F5F5F7" font-family="'Space Grotesk','Inter',sans-serif" font-size="18" font-weight="800" letter-spacing="0.4">Student-OS-X</text>
+
+    <rect x="430" y="15" width="186" height="22" rx="4" fill="#111116" stroke="#2E2E38" stroke-width="1"/>
+    <text x="523" y="29.5" text-anchor="middle" fill="#E4E4E7" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="600">PYTHON · FASTAPI · SQLITE</text>
+
+    <rect x="626" y="15" width="52" height="22" rx="4" fill="#111116" stroke="#00E599" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="652" y="29.5" text-anchor="middle" fill="#00E599" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="700">MIT</text>
+
+    <rect x="694" y="13" width="162" height="26" rx="5" fill="#111116" stroke="#E4E4E7" stroke-width="1.2"/>
+    <text x="775" y="30" text-anchor="middle" fill="#F5F5F7" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1">EXPLORE SYSTEM ↗</text>
+
+    <!-- LEFT: REAL-TIME ARCHITECTURE PIPELINE -->
+    <text x="28" y="82" fill="#80808B" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6">02B // REAL-TIME OPPORTUNITY PIPELINE</text>
+
+    <use href="#pipePath" fill="none" stroke="#2E2E38" stroke-width="2"/>
+    <path d="M58,144 L442,144" fill="none" stroke="#00E599" stroke-width="2" stroke-opacity="0.5" pathLength="1" stroke-dasharray="0.18 0.82">
+      <animate attributeName="stroke-dashoffset" from="1" to="0" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+
+    <g>
+      <circle r="9" fill="url(#pktWhite)"/>
+      <circle r="3" fill="#00E599"/>
+      <animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#pipePath"/></animateMotion>
+    </g>
+
+    <g font-family="'JetBrains Mono',Consolas,monospace" text-anchor="middle">
+      <rect x="28" y="118" width="84" height="52" rx="6" fill="#0A0A0D" stroke="#2E2E38" stroke-width="1.2"/>
+      <text x="70" y="142" fill="#F5F5F7" font-size="11.5" font-weight="700">INGEST</text>
+      <text x="70" y="158" fill="#80808B" font-size="9">SIGNALS</text>
+
+      <rect x="138" y="118" width="88" height="52" rx="6" fill="#0A0A0D" stroke="#E4E4E7" stroke-opacity="0.6" stroke-width="1.2"/>
+      <text x="182" y="142" fill="#F5F5F7" font-size="11.5" font-weight="700">FastAPI</text>
+      <text x="182" y="158" fill="#80808B" font-size="9">ENGINE</text>
+
+      <rect x="252" y="118" width="88" height="52" rx="6" fill="#0A0A0D" stroke="#2E2E38" stroke-width="1.2"/>
+      <text x="296" y="142" fill="#F5F5F7" font-size="11.5" font-weight="700">SQLite</text>
+      <text x="296" y="158" fill="#80808B" font-size="9">PERSIST</text>
+
+      <rect x="366" y="118" width="96" height="52" rx="6" fill="#071913" stroke="#00E599" stroke-width="1.4"/>
+      <text x="414" y="142" fill="#00E599" font-size="11.5" font-weight="700">LIVE FEED</text>
+      <text x="414" y="158" fill="#A1A1AA" font-size="9">TRACKER</text>
+    </g>
+
+    <!-- Makefile Orchestration Rail -->
+    <rect x="28" y="186" width="434" height="24" rx="4" fill="#0A0A0D" stroke="#1C1C22" stroke-width="1"/>
+    <text x="245" y="201.5" text-anchor="middle" fill="#80808B" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" letter-spacing="1.4">MAKEFILE ORCHESTRATION RAIL · LOCAL-FIRST EXECUTION</text>
+    <text x="28" y="240" fill="#A1A1AA" font-family="'Inter',-apple-system,sans-serif" font-size="11.5">Local-first opportunity tracker built on FastAPI, SQLite &amp; Rich CLI.</text>
+
+    <!-- RIGHT: LIVE LOG VIEWPORT -->
+    <rect x="488" y="72" width="368" height="170" rx="8" fill="#000000" stroke="#1C1C22" stroke-width="1"/>
+    <rect x="488" y="72" width="368" height="28" rx="8" fill="#0A0A0D"/>
+    <line x1="488" y1="100" x2="856" y2="100" stroke="#1C1C22"/>
+    <text x="504" y="90" fill="#80808B" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" letter-spacing="1.2">RUNTIME LOG // STREAM</text>
+
+    <g font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5">
+      <text x="504" y="126"><tspan fill="#00E599">[SYNC]</tspan><tspan fill="#E4E4E7">  FastAPI router online</tspan></text>
+      <text x="504" y="152"><tspan fill="#E4E4E7">[STORE]</tspan><tspan fill="#A1A1AA"> SQLite index locked (WAL)</tspan></text>
+      <text x="504" y="178"><tspan fill="#FFB020">[TASK]</tspan><tspan fill="#A1A1AA">  Makefile targets verified</tspan></text>
+      <text x="504" y="204"><tspan fill="#FF4D63">[STATE]</tspan><tspan fill="#F5F5F7"> Real-time feed active</tspan></text>
+      <rect x="504" y="218" width="7" height="12" fill="#00E599">
+        <animate attributeName="opacity" values="1;0;1" dur="0.9s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <g fill="none" stroke="#2E2E38" stroke-width="1.2">
+      <polyline points="10,17 10,10 17,10"/>
+      <polyline points="863,10 870,10 870,17"/>
+      <polyline points="10,247 10,254 17,254"/>
+      <polyline points="863,254 870,254 870,247"/>
+    </g>
+    <rect x="0.75" y="0.75" width="878.5" height="262.5" rx="11.5" fill="none" stroke="#1C1C22" stroke-width="1.5"/>
+  </g>
+</svg>

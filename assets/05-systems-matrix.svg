@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 232" width="880" height="232" role="img" aria-label="Snow — Architectural Stack and Systems Matrix">
+  <defs>
+    <clipPath id="matClip"><rect x="0" y="0" width="880" height="232" rx="12"/></clipPath>
+    <path id="busPath" d="M28,204 L852,204"/>
+    <radialGradient id="busGlow">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="40%" stop-color="#FF1F3D"/>
+      <stop offset="100%" stop-color="#FF1F3D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#matClip)">
+    <rect width="880" height="232" fill="#000000"/>
+
+    <text x="28" y="32" fill="#80808B" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.8">03 // ARCHITECTURAL STACK &amp; SYSTEMS MATRIX</text>
+    <text x="852" y="32" text-anchor="end" fill="#FF4D63" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">3 CORE DOMAINS</text>
+
+    <!-- Col 1: Defense & OS (Crimson Accent) -->
+    <rect x="28" y="48" width="262" height="134" rx="8" fill="#0A0A0D" stroke="#1C1C22" stroke-width="1"/>
+    <line x1="28" y1="48" x2="290" y2="48" stroke="#FF1F3D" stroke-width="2.2"/>
+    <text x="46" y="74" fill="#F5F5F7" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.4">DEFENSE &amp; OS</text>
+    <g font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#A1A1AA">
+      <rect x="46" y="92" width="4" height="4" fill="#FF1F3D"/><text x="60" y="98">PowerShell Hardening</text>
+      <rect x="46" y="114" width="4" height="4" fill="#FF1F3D"/><text x="60" y="120">Windows 11 Security</text>
+      <rect x="46" y="136" width="4" height="4" fill="#FF1F3D"/><text x="60" y="142">Tiered Policy Engines</text>
+      <rect x="46" y="158" width="4" height="4" fill="#FF1F3D"/><text x="60" y="164">Recursive Self-Healing</text>
+    </g>
+
+    <!-- Col 2: Backend & Data (Titanium Accent) -->
+    <rect x="309" y="48" width="262" height="134" rx="8" fill="#0A0A0D" stroke="#1C1C22" stroke-width="1"/>
+    <line x1="309" y1="48" x2="571" y2="48" stroke="#E4E4E7" stroke-width="2.2"/>
+    <text x="327" y="74" fill="#F5F5F7" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.4">BACKEND &amp; DATA</text>
+    <g font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#A1A1AA">
+      <rect x="327" y="92" width="4" height="4" fill="#E4E4E7"/><text x="341" y="98">Python 3 &amp; Async IO</text>
+      <rect x="327" y="114" width="4" height="4" fill="#E4E4E7"/><text x="341" y="120">FastAPI &amp; REST Schemas</text>
+      <rect x="327" y="136" width="4" height="4" fill="#E4E4E7"/><text x="341" y="142">SQLite Local Persistence</text>
+      <rect x="327" y="158" width="4" height="4" fill="#E4E4E7"/><text x="341" y="164">Rich CLI Engineering</text>
+    </g>
+
+    <!-- Col 3: Automation & AI (Emerald Accent) -->
+    <rect x="590" y="48" width="262" height="134" rx="8" fill="#0A0A0D" stroke="#1C1C22" stroke-width="1"/>
+    <line x1="590" y1="48" x2="852" y2="48" stroke="#00E599" stroke-width="2.2"/>
+    <text x="608" y="74" fill="#F5F5F7" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.4">AUTOMATION &amp; AI</text>
+    <g font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#A1A1AA">
+      <rect x="608" y="92" width="4" height="4" fill="#00E599"/><text x="622" y="98">Makefile &amp; GitHub Actions</text>
+      <rect x="608" y="114" width="4" height="4" fill="#00E599"/><text x="622" y="120">WSL2 / Linux Workflows</text>
+      <rect x="608" y="136" width="4" height="4" fill="#00E599"/><text x="622" y="142">Local LLM &amp; ML Pipelines</text>
+      <rect x="608" y="158" width="4" height="4" fill="#00E599"/><text x="622" y="164">Zero-Bloat FOSS Tooling</text>
+    </g>
+
+    <!-- Bottom High-Speed Telemetry Bus -->
+    <use href="#busPath" fill="none" stroke="#1C1C22" stroke-width="1.5"/>
+    <g>
+      <ellipse rx="14" ry="5" fill="url(#busGlow)"/>
+      <rect x="-5" y="-1" width="10" height="2" fill="#FFFFFF"/>
+      <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#busPath"/></animateMotion>
+    </g>
+    <circle cx="28" cy="204" r="3" fill="#FF1F3D"/>
+    <circle cx="440" cy="204" r="3" fill="#E4E4E7"/>
+    <circle cx="852" cy="204" r="3" fill="#00E599"/>
+
+    <rect x="0.75" y="0.75" width="878.5" height="230.5" rx="11.5" fill="none" stroke="#1C1C22" stroke-width="1.5"/>
+  </g>
+</svg>
