@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 135" width="1100" height="135">
+  <defs>
+    <clipPath id="f7-clip"><rect x="0" y="0" width="1100" height="135" rx="14"/></clipPath>
+    <linearGradient id="f7-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#010409"/>
+      <stop offset="100%" stop-color="#0B1221"/>
+    </linearGradient>
+    <linearGradient id="f7-wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="68%" stop-color="#A78BFA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="f7-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="f7-blur" filterUnits="userSpaceOnUse" x="-40" y="-20" width="1180" height="180">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <g id="f7-crystal" stroke="#E0F2FE" stroke-width="1.1" stroke-linecap="round">
+      <line x1="-4" y1="0" x2="4" y2="0"/>
+      <line x1="-2" y1="-3.5" x2="2" y2="3.5"/>
+      <line x1="-2" y1="3.5" x2="2" y2="-3.5"/>
+    </g>
+  </defs>
+  <g clip-path="url(#f7-clip)">
+    <rect width="1100" height="135" fill="url(#f7-bg)"/>
+    <path fill="url(#f7-wave)" filter="url(#f7-blur)"
+          d="M-30,72 C240,28 520,108 820,52 C960,26 1040,76 1130,54 L1130,145 L-30,145 Z">
+      <animate attributeName="d" dur="12s" repeatCount="indefinite"
+        values="M-30,72 C240,28 520,108 820,52 C960,26 1040,76 1130,54 L1130,145 L-30,145 Z;M-30,54 C240,98 520,26 820,76 C960,104 1040,36 1130,68 L1130,145 L-30,145 Z;M-30,72 C240,28 520,108 820,52 C960,26 1040,76 1130,54 L1130,145 L-30,145 Z"/>
+    </path>
+    <g id="f7-snow-far">
+      <circle cx="34.8" cy="-8" r="1.3" fill="#CFE3F5" opacity="0.31"><animate attributeName="cy" from="-8" to="145" dur="17.3s" begin="-13.0s" repeatCount="indefinite"/></circle>
+      <circle cx="18.1" cy="-8" r="1.4" fill="#CFE3F5" opacity="0.40"><animate attributeName="cy" from="-8" to="145" dur="18.7s" begin="-15.7s" repeatCount="indefinite"/></circle>
+      <circle cx="135.7" cy="-8" r="1.2" fill="#CFE3F5" opacity="0.31"><animate attributeName="cy" from="-8" to="145" dur="19.4s" begin="-5.4s" repeatCount="indefinite"/></circle>
+      <circle cx="940.2" cy="-8" r="1.3" fill="#CFE3F5" opacity="0.27"><animate attributeName="cy" from="-8" to="145" dur="16.9s" begin="-10.9s" repeatCount="indefinite"/></circle>
+      <circle cx="716.4" cy="-8" r="1.2" fill="#CFE3F5" opacity="0.34"><animate attributeName="cy" from="-8" to="145" dur="18.9s" begin="-7.6s" repeatCount="indefinite"/></circle>
+      <circle cx="544.4" cy="-8" r="1.0" fill="#CFE3F5" opacity="0.31"><animate attributeName="cy" from="-8" to="145" dur="19.3s" begin="-8.8s" repeatCount="indefinite"/></circle>
+      <circle cx="915.2" cy="-8" r="1.3" fill="#CFE3F5" opacity="0.35"><animate attributeName="cy" from="-8" to="145" dur="18.5s" begin="-0.2s" repeatCount="indefinite"/></circle>
+      <circle cx="375.1" cy="-8" r="1.3" fill="#CFE3F5" opacity="0.31"><animate attributeName="cy" from="-8" to="145" dur="15.0s" begin="-7.9s" repeatCount="indefinite"/></circle>
+      <circle cx="884.2" cy="-8" r="0.9" fill="#CFE3F5" opacity="0.40"><animate attributeName="cy" from="-8" to="145" dur="17.1s" begin="-2.7s" repeatCount="indefinite"/></circle>
+      <circle cx="588.5" cy="-8" r="1.4" fill="#CFE3F5" opacity="0.40"><animate attributeName="cy" from="-8" to="145" dur="18.7s" begin="-3.7s" repeatCount="indefinite"/></circle>
+      <circle cx="589.6" cy="-8" r="1.2" fill="#CFE3F5" opacity="0.39"><animate attributeName="cy" from="-8" to="145" dur="20.6s" begin="-2.1s" repeatCount="indefinite"/></circle>
+      <circle cx="826.4" cy="-8" r="0.9" fill="#CFE3F5" opacity="0.41"><animate attributeName="cy" from="-8" to="145" dur="21.0s" begin="-13.2s" repeatCount="indefinite"/></circle>
+      <circle cx="591.6" cy="-8" r="1.3" fill="#CFE3F5" opacity="0.34"><animate attributeName="cy" from="-8" to="145" dur="20.8s" begin="-15.4s" repeatCount="indefinite"/></circle>
+      <circle cx="327.8" cy="-8" r="1.0" fill="#CFE3F5" opacity="0.29"><animate attributeName="cy" from="-8" to="145" dur="17.6s" begin="-10.0s" repeatCount="indefinite"/></circle>
+      <circle cx="657.9" cy="-8" r="1.2" fill="#CFE3F5" opacity="0.29"><animate attributeName="cy" from="-8" to="145" dur="16.4s" begin="-0.6s" repeatCount="indefinite"/></circle>
+      <circle cx="932.3" cy="-8" r="1.1" fill="#CFE3F5" opacity="0.42"><animate attributeName="cy" from="-8" to="145" dur="15.6s" begin="-1.1s" repeatCount="indefinite"/></circle>
+      <circle cx="59.3" cy="-8" r="1.0" fill="#CFE3F5" opacity="0.24"><animate attributeName="cy" from="-8" to="145" dur="15.4s" begin="-14.8s" repeatCount="indefinite"/></circle>
+      <circle cx="176.1" cy="-8" r="1.1" fill="#CFE3F5" opacity="0.40"><animate attributeName="cy" from="-8" to="145" dur="19.8s" begin="-19.6s" repeatCount="indefinite"/></circle>
+    </g>
+    <g id="f7-snow-mid">
+      <g transform="translate(330.9 -12)"><animateTransform attributeName="transform" type="translate" from="330.9 -12" to="330.9 147" dur="9.8s" begin="-7.2s" repeatCount="indefinite"/><circle cx="0" cy="0" r="2.2" fill="#E0F2FE" opacity="0.51"><animate attributeName="cx" values="0;8.5;0;-8.5;0" dur="4.9s" begin="-7.2s" repeatCount="indefinite"/></circle></g>
+      <g transform="translate(1001.2 -12)"><animateTransform attributeName="transform" type="translate" from="1001.2 -12" to="1001.2 147" dur="11.2s" begin="-3.2s" repeatCount="indefinite"/><circle cx="0" cy="0" r="1.9" fill="#E0F2FE" opacity="0.66"><animate attributeName="cx" values="0;13.0;0;-13.0;0" dur="5.0s" begin="-3.2s" repeatCount="indefinite"/></circle></g>
+      <g transform="translate(243.8 -12)"><animateTransform attributeName="transform" type="translate" from="243.8 -12" to="243.8 147" dur="12.4s" begin="-10.2s" repeatCount="indefinite"/><circle cx="0" cy="0" r="2.1" fill="#E0F2FE" opacity="0.66"><animate attributeName="cx" values="0;11.7;0;-11.7;0" dur="5.2s" begin="-10.2s" repeatCount="indefinite"/></circle></g>
+      <g transform="translate(25.9 -12)"><animateTransform attributeName="transform" type="translate" from="25.9 -12" to="25.9 147" dur="10.0s" begin="-3.0s" repeatCount="indefinite"/><circle cx="0" cy="0" r="2.2" fill="#E0F2FE" opacity="0.46"><animate attributeName="cx" values="0;8.1;0;-8.1;0" dur="6.0s" begin="-3.0s" repeatCount="indefinite"/></circle></g>
+      <g transform="translate(322.2 -12)"><animateTransform attributeName="transform" type="translate" from="322.2 -12" to="322.2 147" dur="13.1s" begin="-11.9s" repeatCount="indefinite"/><circle cx="0" cy="0" r="2.3" fill="#E0F2FE" opacity="0.53"><animate attributeName="cx" values="0;8.2;0;-8.2;0" dur="5.5s" begin="-11.9s" repeatCount="indefinite"/></circle></g>
+      <g transform="translate(511.8 -12)"><animateTransform attributeName="transform" type="translate" from="511.8 -12" to="511.8 147" dur="11.2s" begin="-6.7s" repeatCount="indefinite"/><circle cx="0" cy="0" r="2.1" fill="#E0F2FE" opacity="0.50"><animate attributeName="cx" values="0;10.5;0;-10.5;0" dur="6.5s" begin="-6.7s" repeatCount="indefinite"/></circle></g>
+      <g transform="translate(593.6 -12)"><animateTransform attributeName="transform" type="translate" from="593.6 -12" to="593.6 147" dur="12.3s" begin="-8.8s" repeatCount="indefinite"/><circle cx="0" cy="0" r="2.0" fill="#E0F2FE" opacity="0.46"><animate attributeName="cx" values="0;8.5;0;-8.5;0" dur="6.7s" begin="-8.8s" repeatCount="indefinite"/></circle></g>
+      <g transform="translate(375.3 -12)"><animateTransform attributeName="transform" type="translate" from="375.3 -12" to="375.3 147" dur="13.5s" begin="-3.5s" repeatCount="indefinite"/><circle cx="0" cy="0" r="1.7" fill="#E0F2FE" opacity="0.56"><animate attributeName="cx" values="0;16.1;0;-16.1;0" dur="6.1s" begin="-3.5s" repeatCount="indefinite"/></circle></g>
+    </g>
+    <g id="f7-snow-near">
+      <g transform="translate(686.3 -16)"><animateTransform attributeName="transform" type="translate" from="686.3 -16" to="686.3 151" dur="7.5s" begin="-0.7s" repeatCount="indefinite"/><g opacity="0.83" transform="scale(1.11)"><use href="#f7-crystal" xlink:href="#f7-crystal"><animate attributeName="x" values="0;20.5;0;-20.5;0" dur="4.6s" begin="-0.7s" repeatCount="indefinite"/></use></g></g>
+      <g transform="translate(803.4 -16)"><animateTransform attributeName="transform" type="translate" from="803.4 -16" to="803.4 151" dur="6.5s" begin="-0.2s" repeatCount="indefinite"/><g opacity="0.65" transform="scale(0.86)"><use href="#f7-crystal" xlink:href="#f7-crystal"><animate attributeName="x" values="0;14.6;0;-14.6;0" dur="5.5s" begin="-0.2s" repeatCount="indefinite"/></use></g></g>
+      <g transform="translate(445.5 -16)"><animateTransform attributeName="transform" type="translate" from="445.5 -16" to="445.5 151" dur="8.3s" begin="-6.7s" repeatCount="indefinite"/><g opacity="0.72" transform="scale(1.08)"><use href="#f7-crystal" xlink:href="#f7-crystal"><animate attributeName="x" values="0;22.9;0;-22.9;0" dur="5.2s" begin="-6.7s" repeatCount="indefinite"/></use></g></g>
+      <g transform="translate(378.5 -16)"><animateTransform attributeName="transform" type="translate" from="378.5 -16" to="378.5 151" dur="7.4s" begin="-4.2s" repeatCount="indefinite"/><g opacity="0.83" transform="scale(0.73)"><use href="#f7-crystal" xlink:href="#f7-crystal"><animate attributeName="x" values="0;25.5;0;-25.5;0" dur="5.2s" begin="-4.2s" repeatCount="indefinite"/></use></g></g>
+    </g>
+    <text x="36" y="58" fill="#F0F8FF" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2.2">END OF TRANSMISSION // SNOW (@TAUFIQLOL)</text>
+    <text x="36" y="84" fill="#8FA6C0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.3">CRYOGENIC NEURAL ARCHITECTURE · SIGNAL ONLY. ZERO NOISE.</text>
+    <circle cx="916" cy="54" r="4" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="928" y="58" fill="#34D399" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">ZERO-TRACE MODE</text>
+    <rect x="0" y="131" width="1100" height="4" fill="url(#f7-bar)"/>
+    <rect x="0.75" y="0.75" width="1098.5" height="133.5" rx="13.5" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+  </g>
+</svg>
